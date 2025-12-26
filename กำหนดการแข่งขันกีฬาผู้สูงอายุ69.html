@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>กำหนดการแข่งขัน โนราเกมส์ 2569</title>
+
+<style>
+:root{
+  --blue:#0B3C6D;
+  --orange:#F59E0B;
+  --bg:#F4F7FB;
+  --card:#ffffff;
+  --text:#1F2937;
+  --muted:#6B7280;
+}
+
+body{
+  margin:0;
+  font-family:"Sarabun","TH Sarabun New",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* ===== Header ===== */
+header{
+  background:linear-gradient(90deg,#082F56,#0B3C6D);
+  color:#fff;
+  padding:32px 20px;
+  text-align:center;
+}
+header h1{margin:0;font-size:32px;}
+header h2{margin:6px 0 0;font-weight:400;}
+
+/* ===== Filter ===== */
+.filter-bar{
+  background:#fff;
+  padding:16px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  justify-content:center;
+  box-shadow:0 4px 12px rgba(0,0,0,.08);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.filter-bar button{
+  border:none;
+  padding:10px 16px;
+  border-radius:999px;
+  background:#E5E7EB;
+  cursor:pointer;
+  font-weight:700;
+}
+
+.filter-bar button.active{
+  background:var(--orange);
+  color:#fff;
+}
+
+/* ===== Layout ===== */
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:40px 20px 100px;
+}
+
+.section{
+  margin-bottom:90px;
+}
+
+.section-title{
+  font-size:26px;
+  font-weight:800;
+  color:var(--blue);
+  margin-bottom:28px;
+}
+
+/* ===== Timeline ===== */
+.timeline{
+  position:relative;
+  padding-left:44px;
+}
+
+.timeline::before{
+  content:"";
+  position:absolute;
+  left:16px;
+  top:0;
+  bottom:0;
+  width:4px;
+  background:#FBBF24;
+  border-radius:10px;
+}
+
+.event{
+  position:relative;
+  background:var(--card);
+  padding:20px 24px;
+  margin-bottom:24px;
+  border-radius:18px;
+  box-shadow:0 10px 22px rgba(0,0,0,.08);
+}
+
+.event::before{
+  content:"";
+  position:absolute;
+  left:-36px;
+  top:26px;
+  width:14px;
+  height:14px;
+  background:var(--orange);
+  border-radius:50%;
+  border:3px solid #fff;
+}
+
+.date{
+  font-size:18px;
+  font-weight:800;
+  color:var(--blue);
+  margin-bottom:6px;
+}
+
+.time{
+  font-weight:700;
+  margin-bottom:4px;
+}
+
+.desc{
+  color:var(--muted);
+  line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>กำหนดการแข่งขันกีฬาและนันทนาการผู้สูงอายุแห่งประเทศไทย ครั้งที่ 18</h1>
+  <h2>“โนราเกมส์” ประจำปี 2569</h2>
+</header>
+
+<!-- ===== FILTER ===== -->
+<div class="filter-bar">
+  <button class="active" onclick="filterSport('all')">ทั้งหมด</button>
+  <button onclick="filterSport('gateball')">เกทบอล</button>
+  <button onclick="filterSport('golf')">กอล์ฟ</button>
+    <button onclick="filterSport('takraw')">ตะกร้อ</button>
+  <button onclick="filterSport('petanque')">เปตอง</button>
+  <button onclick="filterSport('woodball')">วู้ดบอล</button>
+  <button onclick="filterSport('aeroboxing')">แอโรบิกมวยไทย</button>
+  <button onclick="filterSport('chess')">หมากรุกไทย</button>
+  <button onclick="filterSport('badminton')">แบดมินตัน</button>
+  <button onclick="filterSport('karaoke')">คาราโอเกะ</button>
+  <button onclick="filterSport('dance')">ลีลาศ</button>
+</div>
+
+<div class="container">
+
+<!-- ================= เกทบอล ================= -->
+<section class="section sport" data-sport="gateball">
+  <div class="section-title">🟢 กีฬาเกทบอล</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">27 พฤษภาคม 2569</div>
+      <div class="time">11.00 น.</div>
+      <div class="desc">ประชุมเจ้าหน้าที่เทคนิค</div>
+    </div>
+
+    <div class="event">
+      <div class="date">28 พฤษภาคม 2569</div>
+      <div class="time">13.00 น.</div>
+      <div class="desc">ประชุมผู้จัดการทีม</div>
+    </div>
+
+    <div class="event">
+      <div class="date">29 พฤษภาคม 2569</div>
+      <div class="time">07.30 – 17.30 น.</div>
+      <div class="desc">แข่งขันชายคู่ และหญิงคู่</div>
+    </div>
+
+    <div class="event">
+      <div class="date">30 พฤษภาคม 2569</div>
+      <div class="time">07.30 – 16.50 น.</div>
+      <div class="desc">
+        แข่งขันคู่ผสม (Double)<br>
+        <strong>พิธีมอบเหรียญรางวัล ประเภทชายคู่ หญิงคู่ และคู่ผสม</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= กอล์ฟ ================= -->
+<section class="section sport" data-sport="golf">
+  <div class="section-title">🟡 กีฬากอล์ฟ</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">26 พฤษภาคม 2569</div>
+      <div class="time">14.00 น.</div>
+      <div class="desc">ประชุมผู้จัดการทีม</div>
+    </div>
+
+    <div class="event">
+      <div class="date">27 พฤษภาคม 2569</div>
+      <div class="time">06.15 น.</div>
+      <div class="desc">แข่งขันรอบคัดเลือก วันที่ 1</div>
+    </div>
+
+    <div class="event">
+      <div class="date">28 พฤษภาคม 2569</div>
+      <div class="time">06.15 น.</div>
+      <div class="desc">แข่งขันรอบคัดเลือก วันที่ 2</div>
+    </div>
+
+    <div class="event">
+      <div class="date">29 พฤษภาคม 2569</div>
+      <div class="time">07.00 น.</div>
+      <div class="desc">
+        รอบชิงชนะเลิศ<br>
+        <strong>พิธีมอบเหรียญรางวัลการแข่งขันกีฬากอล์ฟ เวลา 14.30 น.</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= ตะกร้อ ================= -->
+<section class="section sport" data-sport="takraw">
+  <div class="section-title">🟠 กีฬาตะกร้อ</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">วันอังคารที่ 26 พฤษภาคม 2569</div>
+      <div class="time">13.00 น.</div>
+      <div class="desc">
+        ประชุมผู้ตัดสินและเจ้าหน้าที่เทคนิค<br>
+        ณ โดมอเนกประสงค์โรงเรียนพัทลุง
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพุธที่ 27 พฤษภาคม 2569</div>
+      <div class="time">11.00 น.</div>
+      <div class="desc">
+        ประชุมผู้จัดการทีม<br>
+        ณ โดมอเนกประสงค์โรงเรียนพัทลุง
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพฤหัสบดีที่ 28 พฤษภาคม 2569</div>
+      <div class="time">08.30 น.</div>
+      <div class="desc">
+        เริ่มการแข่งขันเซปักตะกร้อ<br>
+        เริ่มการแข่งขันตะกร้อวงเตะทน
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันศุกร์ที่ 29 พฤษภาคม 2569</div>
+      <div class="time">08.30 น.</div>
+      <div class="desc">
+        ดำเนินการแข่งขันเซปักตะกร้อ<br>
+        และตะกร้อวงเตะทน (ต่อ)
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันเสาร์ที่ 30 พฤษภาคม 2569</div>
+      <div class="time">08.30 น.</div>
+      <div class="desc">
+        รอบชิงชนะเลิศการแข่งขันตะกร้อ<br>
+        และพิธีมอบเหรียญรางวัล
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= เปตอง ================= -->
+<!-- ================= เปตอง ================= -->
+<section class="section sport" data-sport="petanque">
+  <div class="section-title">🔵 กีฬาเปตอง</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">วันพุธที่ 27 พฤษภาคม 2569</div>
+      <div class="time">10.00 น.</div>
+      <div class="desc">
+        ประชุมผู้จัดการทีม ณ สนามเปตอง
+      </div>
+      <div class="time">11.00 น.</div>
+      <div class="desc">
+        อบรมเจ้าหน้าที่เทคนิค ณ สนามเปตอง
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพฤหัสบดีที่ 28 พฤษภาคม 2569</div>
+      <div class="time">08.00 น.</div>
+      <div class="desc">
+        นักกีฬารายงานตัว ประเภทคู่ชาย<br>
+        นักกีฬารายงานตัว ประเภท Shooting หญิง
+      </div>
+      <div class="time">08.30 น.</div>
+      <div class="desc">
+        แข่งขันประเภทคู่ชาย จนถึงรอบก่อนรองชนะเลิศ<br>
+        แข่งขันประเภท Shooting หญิง จนถึงรอบชิงชนะเลิศ<br>
+        <strong>พิธีมอบเหรียญรางวัล ประเภท Shooting หญิง</strong>
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันศุกร์ที่ 29 พฤษภาคม 2569</div>
+      <div class="time">08.00 น.</div>
+      <div class="desc">
+        นักกีฬารายงานตัว ประเภทคู่หญิง<br>
+        นักกีฬารายงานตัว ประเภท Shooting ชาย
+      </div>
+      <div class="time">08.30 น.</div>
+      <div class="desc">
+        แข่งขันประเภทคู่หญิง จนถึงรอบก่อนรองชนะเลิศ<br>
+        แข่งขันประเภท Shooting ชาย จนถึงรอบชิงชนะเลิศ<br>
+        <strong>พิธีมอบเหรียญรางวัล ประเภท Shooting ชาย</strong>
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันเสาร์ที่ 30 พฤษภาคม 2569</div>
+      <div class="time">08.00 น.</div>
+      <div class="desc">
+        นักกีฬารายงานตัว ประเภทคู่ชาย และประเภทคู่หญิง
+      </div>
+      <div class="time">09.00 น.</div>
+      <div class="desc">
+        แข่งขันรอบก่อนรองชนะเลิศ และรอบชิงชนะเลิศ<br>
+        ประเภทคู่ชาย และประเภทคู่หญิง<br>
+        <strong>พิธีมอบเหรียญรางวัล ประเภทคู่ชาย และประเภทคู่หญิง</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= วู้ดบอล ================= -->
+<section class="section sport" data-sport="woodball">
+  <div class="section-title">🟣 กีฬาวู้ดบอล</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">26 พฤษภาคม 2569</div>
+      <div class="time">14.00 น.</div>
+      <div class="desc">ประชุมเจ้าหน้าที่เทคนิค</div>
+    </div>
+
+    <div class="event">
+      <div class="date">27 พฤษภาคม 2569</div>
+      <div class="time">10.00 น.</div>
+      <div class="desc">ประชุมผู้จัดการทีม</div>
+    </div>
+
+    <div class="event">
+      <div class="date">28 พฤษภาคม 2569</div>
+      <div class="time">07.30 น.</div>
+      <div class="desc">แข่งขันวันที่ 1</div>
+    </div>
+
+    <div class="event">
+      <div class="date">29 พฤษภาคม 2569</div>
+      <div class="time">07.30 น.</div>
+      <div class="desc">แข่งขันวันที่ 2</div>
+    </div>
+
+    <div class="event">
+      <div class="date">30 พฤษภาคม 2569</div>
+      <div class="time">07.30 – 16.00 น.</div>
+      <div class="desc">
+        แข่งขันวันที่ 3<br>
+        <strong>พิธีมอบเหรียญรางวัลการแข่งขันกีฬาวู้ดบอล</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= แอโรบิกมวยไทย ================= -->
+<section class="section sport" data-sport="aeroboxing">
+  <div class="section-title">🟠 แอโรบิกมวยไทย</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">27 พฤษภาคม 2569</div>
+      <div class="time">09.00 – 10.00 น.</div>
+      <div class="desc">ประชุมผู้ตัดสินและผู้จัดการทีม</div>
+    </div>
+
+    <div class="event">
+      <div class="date">28 พฤษภาคม 2569</div>
+      <div class="time">11.00 น.</div>
+      <div class="desc">แข่งขันรอบคัดเลือก วันที่ 1</div>
+    </div>
+
+    <div class="event">
+      <div class="date">29 พฤษภาคม 2569</div>
+      <div class="time">11.00 น.</div>
+      <div class="desc">แข่งขันรอบคัดเลือก วันที่ 2</div>
+    </div>
+
+    <div class="event">
+      <div class="date">30 พฤษภาคม 2569</div>
+      <div class="time">09.30 – 11.30 น.</div>
+      <div class="desc">
+        รอบชิงชนะเลิศ<br>
+        <strong>พิธีมอบเหรียญรางวัลการแข่งขันแอโรบิกมวยไทย</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= หมากรุกไทย ================= -->
+<section class="section sport" data-sport="chess">
+  <div class="section-title">⚪ หมากรุกไทย</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">26 พฤษภาคม 2569</div>
+      <div class="time">13.00 น.</div>
+      <div class="desc">ประชุมผู้ตัดสินและเจ้าหน้าที่เทคนิค</div>
+    </div>
+
+    <div class="event">
+      <div class="date">27 พฤษภาคม 2569</div>
+      <div class="time">10.00 น.</div>
+      <div class="desc">ประชุมผู้จัดการทีม</div>
+    </div>
+
+    <div class="event">
+      <div class="date">28 พฤษภาคม 2569</div>
+      <div class="time">10.00 น.</div>
+      <div class="desc">แข่งขันวันที่ 1</div>
+    </div>
+
+    <div class="event">
+      <div class="date">29 พฤษภาคม 2569</div>
+      <div class="time">10.00 – 12.00 น.</div>
+      <div class="desc">
+        แข่งขันวันที่ 2<br>
+        <strong>พิธีมอบเหรียญรางวัลการแข่งขันหมากรุกไทย</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= แบดมินตัน ================= -->
+<!-- ================= แบดมินตัน ================= -->
+<section class="section sport" data-sport="badminton">
+  <div class="section-title">🟤 กีฬาแบดมินตัน</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">วันอังคารที่ 26 พฤษภาคม 2569</div>
+      <div class="time">13.00 – 15.00 น.</div>
+      <div class="desc">
+        อบรมเจ้าหน้าที่เทคนิค<br>
+        ณ สนามแบดมินตัน เจ คอร์ท พัทลุง
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพุธที่ 27 พฤษภาคม 2569</div>
+      <div class="time">13.00 – 15.00 น.</div>
+      <div class="desc">
+        ประชุมเจ้าหน้าที่ทีม
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพฤหัสบดีที่ 28 พฤษภาคม 2569</div>
+      <div class="time">09.00 – 09.30 น.</div>
+      <div class="desc">นักกีฬารายงานตัว</div>
+      <div class="time">09.30 – 21.00 น.</div>
+      <div class="desc">
+        แข่งขันรอบแรก และรอบสอง<br>
+        (ชายเดี่ยว หญิงเดี่ยว ชายคู่ หญิงคู่ คู่ผสม)
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันศุกร์ที่ 29 พฤษภาคม 2569</div>
+      <div class="time">09.00 – 09.30 น.</div>
+      <div class="desc">นักกีฬารายงานตัว</div>
+      <div class="time">09.30 – 21.00 น.</div>
+      <div class="desc">
+        แข่งขันรอบก่อนรองชนะเลิศ และรอบรองชนะเลิศ
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันเสาร์ที่ 30 พฤษภาคม 2569</div>
+      <div class="time">09.30 – 13.00 น.</div>
+      <div class="desc">
+        แข่งขันรอบชิงชนะเลิศ
+      </div>
+      <div class="time">13.00 – 14.00 น.</div>
+      <div class="desc">
+        <strong>พิธีมอบเหรียญรางวัลการแข่งขันกีฬาแบดมินตัน ทุกประเภท</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= คาราโอเกะ ================= -->
+<!-- ================= คาราโอเกะ ================= -->
+<section class="section sport" data-sport="karaoke">
+  <div class="section-title">🎤 การประกวดร้องเพลงคาราโอเกะ</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">วันอังคารที่ 26 พฤษภาคม 2569</div>
+      <div class="time">10.00 น.</div>
+      <div class="desc">
+        ประชุมผู้จัดการทีม<br>
+        ลงทะเบียน และทดสอบระบบเพลง
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพุธที่ 27 พฤษภาคม 2569</div>
+      <div class="time">09.00 – 18.00 น.</div>
+      <div class="desc">
+        การประกวดร้องเพลงคาราโอเกะ<br>
+        ประเภทเพลงลูกทุ่งชาย และเพลงลูกกรุงชาย<br>
+        (ประกาศผลผู้เข้ารอบ)
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพฤหัสบดีที่ 28 พฤษภาคม 2569</div>
+      <div class="time">09.00 – 18.00 น.</div>
+      <div class="desc">
+        การประกวดร้องเพลงคาราโอเกะ<br>
+        ประเภทเพลงลูกทุ่งหญิง และเพลงลูกกรุงหญิง<br>
+        (ประกาศผลผู้เข้ารอบ)
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันศุกร์ที่ 29 พฤษภาคม 2569</div>
+      <div class="time">10.30 น.</div>
+      <div class="desc">
+        การประกวดรอบชิงชนะเลิศ<br>
+        ประเภทลูกทุ่ง และลูกกรุง ชาย/หญิง
+      </div>
+      <div class="time">12.30 น.</div>
+      <div class="desc">
+        <strong>พิธีมอบรางวัลการประกวดร้องเพลงคาราโอเกะ</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= ลีลาศ ================= -->
+<!-- ================= ลีลาศ ================= -->
+<section class="section sport" data-sport="dance">
+  <div class="section-title">💃 กีฬาลีลาศ</div>
+  <div class="timeline">
+
+    <div class="event">
+      <div class="date">วันอังคารที่ 26 พฤษภาคม 2569</div>
+      <div class="time">13.00 น.</div>
+      <div class="desc">
+        ประชุมผู้ตัดสินและเจ้าหน้าที่เทคนิค
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพุธที่ 27 พฤษภาคม 2569</div>
+      <div class="time">10.00 น.</div>
+      <div class="desc">
+        ประชุมผู้จัดการทีม
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันพฤหัสบดีที่ 28 พฤษภาคม 2569</div>
+      <div class="time">09.30 น.</div>
+      <div class="desc">
+        รายงานตัวการแข่งขัน รอบคัดเลือก
+      </div>
+      <div class="time">10.30 – 19.00 น.</div>
+      <div class="desc">
+        การแข่งขันลีลาศ รอบคัดเลือก<br>
+        (สแตนดาร์ด / ลาตินอเมริกัน / ประเภททั่วไป)
+      </div>
+    </div>
+
+    <div class="event">
+      <div class="date">วันศุกร์ที่ 29 พฤษภาคม 2569</div>
+      <div class="time">08.00 น.</div>
+      <div class="desc">
+        รายงานตัวการแข่งขัน รอบชิงชนะเลิศ
+      </div>
+      <div class="time">10.00 – 16.00 น.</div>
+      <div class="desc">
+        การแข่งขันรอบชิงชนะเลิศ
+      </div>
+      <div class="time">16.00 น.</div>
+      <div class="desc">
+        <strong>พิธีมอบรางวัลการแข่งขันกีฬาลีลาศ</strong>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</div>
+
+<script>
+function filterSport(type){
+  document.querySelectorAll('.filter-bar button').forEach(b=>b.classList.remove('active'));
+  event.target.classList.add('active');
+
+  document.querySelectorAll('.sport').forEach(sec=>{
+    sec.style.display = (type === 'all' || sec.dataset.sport === type) ? 'block' : 'none';
+  });
+}
+</script>
+
+</body>
+</html>
